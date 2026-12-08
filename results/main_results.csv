@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,f1_unacc,f1_acc,f1_good,f1_vgood,recall_unacc,recall_acc,recall_good,recall_vgood
+Majority baseline,0.699,0.206,0.823,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+A: expert system,0.89,0.795,0.951,0.789,0.727,0.714,0.906,0.843,0.762,1.0
+B: PRISM,0.892,0.743,0.943,0.792,0.649,0.588,1.0,0.678,0.571,0.5

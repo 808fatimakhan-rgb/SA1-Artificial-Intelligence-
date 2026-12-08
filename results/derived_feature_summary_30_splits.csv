@@ -1,0 +1,5 @@
+model,rules,acc,acc_sd,f1,f1_sd
+A: expert system,6.0,0.9,0.012,0.824,0.024
+B0: original attributes,173.333,0.896,0.011,0.731,0.033
+B1: original + price,118.033,0.941,0.01,0.83,0.032
+B2: price replaces buying/maint,128.8,0.942,0.009,0.822,0.03

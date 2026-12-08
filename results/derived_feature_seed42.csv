@@ -1,0 +1,5 @@
+model,rules,avg_len,accuracy,macro_f1,f1_acc,f1_good,f1_vgood,conflicts,unclassified
+B0: original attributes,156,4.949,0.892,0.743,0.792,0.649,0.588,31,44
+B1: original + price,110,4.4,0.913,0.83,0.81,0.829,0.727,20,34
+B2: price replaces buying/maint,124,4.468,0.938,0.851,0.87,0.857,0.698,10,9
+A: expert system,6,,0.89,0.795,0.789,0.727,0.714,0,0

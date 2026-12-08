@@ -1,0 +1,3 @@
+model,accuracy,macro_f1
+A: expert system,0.758,0.74
+B: PRISM,0.763,0.703

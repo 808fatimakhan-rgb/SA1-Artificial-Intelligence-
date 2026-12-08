@@ -1,0 +1,7 @@
+rule,fired_train,precision_train,class_predicted
+R1,398,1.0,unacc
+R2,279,1.0,unacc
+R3,60,0.75,vgood
+R4,73,0.603,good
+R5,301,0.781,acc
+R6,98,1.0,unacc
